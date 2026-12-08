@@ -1,1 +1,1 @@
-# ASMA-PARVEEN
+# ASMA-PARVEENAsma Parveen is a B.A. graduate from New Delhi with practical skills in digital marketing, accounts and office administration. She works with Brevo email marketing, social media marketing, Google Ads and SEO, uses Tally with GST for accounting, and is comfortable with MS Word, Excel and PowerPoint. A quick learner who is hard-working and communicates well, she is looking for a role where she can apply her skills and contribute to the company's growth.
